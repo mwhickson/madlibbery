@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Madlibbery</title>
+
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="./print.css">
+</head>
+
+<body>
+
+    <div id="app">
+        <header class="no-print">
+            <div style="display: flex;">
+                <h1 style="flex: 1; font-size: 0.75rem; text-transform: uppercase;">Madlibbery</h1>
+            </div>
+        </header>
+
+        <div class="dashboard">
+        </div>
+
+        <hr>
+
+        <h2>Additional Notes</h2>
+        <textarea id="notes-input" rows="5" class="no-print"></textarea>
+        <div id="notes-display" class="print-only"></div>
+
+        <div class="no-print">
+            <h2 style="display: none;">Resources</h2>
+            <ul class="menu">
+                <li><a target="_blank" href="https://mwhickson.github.io/madlibbery/">Web Application</a></li>
+                <li><a target="_blank" href="https://github.com/mwhickson/madlibbery/">GitHub</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <script>
+        var controller = null;
+    </script>
+    <script type="module">
+        import { Token } from "./script.js";
+        const t = new Token("ADJECTIVE");
+        const resolvedText = t.replaceToken("That is a really {{ADJECTIVE}} car. It almost defines '{{ADJECTIVE}}'!", "nice");
+
+        console.log(resolvedText, t.getToken(), t);
+
+        // import { AppController } from "./script.js";
+        // controller = AppController;
+        // window.onload = controller.init;
+    </script>
+</body>
+
+</html>

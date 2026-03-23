@@ -1,0 +1,97 @@
+:root {
+    color-scheme: light dark;
+    --accent: light-dark(black, white);
+    --bg: light-dark(white, black);
+    --bg-print: light-dark(white, black);
+    --border: light-dark(#eee, #444);
+    --danger: light-dark(#900, #c00);
+    --semi-bold: 600;
+    --text: light-dark(#333, #ccc);
+    --text2: light-dark(#777, #999);
+    --text-inverse: light-dark(white, black);
+}
+
+body {
+    background: var(--bg);
+    color: var(--text);
+    font-size: 12px;
+    margin: 0;
+    padding: 10px;
+}
+
+body, textarea {
+    font-family: system-ui, sans-serif;
+    font-size: 0.8rem;
+}
+
+button {
+    background: var(--accent);
+    border: none;
+    color: var(--text-inverse);
+    font-weight: var(--semi-bold);
+    padding: 10px;
+}
+
+hr {
+    background-color: var(--border);
+    border: 0;
+    height: 1px;
+}
+
+label {
+    color: var(--text2);
+    display: block;
+    font-weight: var(--semi-bold);
+    margin-bottom: 2px;
+}
+
+input,
+textarea,
+select {
+    border: 1px solid var(--border);
+    box-sizing: border-box;
+    padding: 5px;
+    width: 100%;
+}
+
+#app {
+    margin: 0 auto;
+    max-width: 1300px;
+    width: 100%;
+}
+
+.menu {
+    border-bottom: 1px solid var(--border);
+    border-top: 1px solid var(--border);
+    display: flex;
+    font-weight: var(--semi-bold);
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+}
+
+.menu li {
+    display: block;
+    flex: 1;
+    margin: 0;
+    padding: 0;
+}
+
+.menu li a {
+    cursor: pointer;
+    display: block;
+    color: var(--accent);
+    padding: 10px 0;
+    text-align: center;
+    text-decoration: none;
+}
+
+.menu li a:hover {
+    background: var(--accent);
+    color: var(--text-inverse);
+}
+
+.print-only {
+    display: none !important;
+}
