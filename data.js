@@ -278,6 +278,97 @@ const quest_givers = [
     "wizard",
 ];
 
+// REF: https://rpgalchemy.com/dungeon-world-adventure-builder/
+// REF: https://a-dungeon-world.fandom.com/wiki/Dungeon_Starters
+const templates = [
+    "We are exploring _____ that lies _____ seeking the _____.",
+
+    // >>> exploring...
+    // a remote ruin
+    // an overgrown necropolis
+    // the ruins of an ancient city
+    // a flooded settlement
+    // an abandoned village
+    // a twisting canyon
+    // a lost valley
+    // a long-forgotten road
+    // a legendary battle site
+    // a mysterious cavern
+
+    // >>> that lies...
+    // on an uncharted island
+    // along the edge of a great swamp
+    // high in the mountains
+    // in a desolate wasteland
+    // in the freezing tundra
+    // deep in an ancient forest
+    // in the windswept badlands
+    // among the rolling dunes
+    // in a tropical jungle
+    // in the middle of hostile territory
+
+    // >>> seeking the...
+    // temple of a dead deity.
+    // crypt of a forgotten hero.
+    // vault of the last dwarven king.
+    // prison of a bound demon.
+    // lair of a legendary beast.
+    // hideout of a notorious thief.
+    // cathedral of a fallen god.
+    // monastery of a mystic order.
+    // fortress of a tyrannical warlord.
+    // tower of a mad wizard.
+
+    "We are here to _____ guarded by _____ and _____.",
+
+    // >>> here to...
+    // find an ancient artifact
+    // search for a cure
+    // rescue someone in distress
+    // use a sacred site
+    // bring a villain to justice
+    // find the chosen one
+    // recover our souls
+    // stop the release of an ancient evil
+    // seek forbidden knowledge
+    // close an unholy portal
+
+    // >>> guarded by...
+    // undead horrors
+    // crazed cultists
+    // twisted abominations
+    // ruthless assassins
+    // monstrous hordes
+    // foul demons
+    // deadly traps
+    // powerful constructs
+    // wild beasts
+    // skilled warriors
+
+    // >>> and...
+    // an un-living lord.
+    // an alien horror.
+    // a fallen angel.
+    // an ancient dragon.
+    // a powerful sorcerer.
+    // a despotic warrior.
+    // a zealous priest.
+    // an infernal fiend.
+    // a criminal mastermind.
+    // the one that betrayed us.
+
+    // ---
+
+    /*
+    You are at the entrance to NAMED DUNGEON LOCATION, which is located in/on NAMED FANTASTIC / UNNATURAL SURROUNDINGS.
+    You have journeyed here to QUEST on behalf of MORALLY AMBIGUOUS CHARACTER.
+    Your luck has turned sour though, because IMMEDIATE IMPEDIMENT.
+    And that’s a real problem because GRUELING CONSEQUENCES.
+    To make matters worse, you have just seen signs of APPROACHING THREAT.
+    You can’t turn back since YET ANOTHER ANNOYING REASON.
+    */
+];
+
 const data = {
     Actions: actions,
     Adjectives: adjectives,
@@ -285,6 +376,7 @@ const data = {
     Items: items,
     Locations: locations,
     QuestGivers: quest_givers,
+    Templates: templates,
 };
 
 export { data };

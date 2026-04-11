@@ -30,6 +30,8 @@
         <div class="no-print">
             <h2 style="display: none;">Resources</h2>
             <ul class="menu">
+                <li><a target="_blank" href="https://rpgalchemy.com/dungeon-world-adventure-builder/">Dungeon World Adventure Builder</a></li>
+                <li><a target="_blank" href="https://a-dungeon-world.fandom.com/wiki/Dungeon_Starters">Dungeon Starters</a></li>
                 <li><a target="_blank" href="https://mwhickson.github.io/madlibbery/">Web Application</a></li>
                 <li><a target="_blank" href="https://github.com/mwhickson/madlibbery/">GitHub</a></li>
             </ul>
@@ -40,7 +42,7 @@
         var controller = null;
     </script>
     <script type="module">
-        import { Token } from "./script.js";
+        import { Template, Token } from "./script.js";
         const t = new Token("ADJECTIVE");
         const resolvedText = t.replaceToken("That is a really {{ADJECTIVE}} car. It almost defines '{{ADJECTIVE}}'!", "nice");
 

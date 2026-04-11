@@ -12,7 +12,9 @@ class Token {
     token;
 
     constructor(text) {
-        this.token = Token.CreateToken(text);
+        if (text) {
+            this.token = Token.CreateToken(text);
+        }
     }
 
     getToken() {
@@ -37,6 +39,30 @@ class Token {
         }
 
         return "";
+    }
+}
+
+class Template {
+    body;
+    tokens;
+    values;
+
+    constructor(text, tokens = [], values = []) {
+        body = text ?? "";
+        tokens = tokens ?? [];
+        values = values ?? [];
+    }
+
+    resolveTemplate() {
+        return Template.ResolveTemplate(this.body, this.tokens, this.values);
+    }
+
+    updateTokenValue(token, value) {
+        // TODO:
+    }
+
+    static ResolveTemplate(text, tokens = [], values = []) {
+        // TODO:
     }
 }
 
@@ -98,4 +124,4 @@ class Token {
 
 // export { App, AppController }
 
-export { Token };
+export { Template, Token };
